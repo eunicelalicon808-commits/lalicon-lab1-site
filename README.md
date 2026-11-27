@@ -1,1 +1,4 @@
-# lalicon-lab1-site
+<!DOCTYPE html>
+<html><head><title>My Cloud Lab</title></head>
+<body><h1>Hello from the cloud!</h1>
+<p>Name: EUNICE A. LALICON &nbsp; Block: 3</p>
